@@ -1,0 +1,3658 @@
+{
+  "project": "Raluza Online",
+  "generated_by": "tools/export-assets.ts",
+  "art_source": "client/src/gfx/ (desenhado por código, exportado para PNG)",
+  "license": "Original do projeto — arte gerada por código, sem material de terceiros.",
+  "technical_frame": {
+    "engine": "Phaser 3.90.0",
+    "art_grid": "16x16 (escala 2 => 32px em tela)",
+    "filtering": "nearest (NEAREST / image-rendering: pixelated)",
+    "transparency": "alfa 8 bits, sem cor de fundo assada",
+    "tileset": "1152x32 (faixa horizontal, 36 tiles de 32px)",
+    "sprites": "32x32 por quadro; classes 96x128 (4 direções x 3 quadros)",
+    "icons": "16x16 (grade 16x16), exibidos em escala inteira 16/32/48/64"
+  },
+  "assets": [
+    {
+      "file": "assets/icons/crest.png",
+      "kind": "icon",
+      "bytes": 202,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_0.png",
+      "kind": "icon",
+      "bytes": 146,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_1.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_10.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_2.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_3.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_4.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_5.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_6.png",
+      "kind": "icon",
+      "bytes": 146,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_7.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_8.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_amulet_any_9.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_0.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_1.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_10.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_2.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_3.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_4.png",
+      "kind": "icon",
+      "bytes": 141,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_5.png",
+      "kind": "icon",
+      "bytes": 141,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_6.png",
+      "kind": "icon",
+      "bytes": 141,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_7.png",
+      "kind": "icon",
+      "bytes": 141,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_8.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_archer_9.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_0.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_1.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_10.png",
+      "kind": "icon",
+      "bytes": 162,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_2.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_3.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_4.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_5.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_6.png",
+      "kind": "icon",
+      "bytes": 157,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_7.png",
+      "kind": "icon",
+      "bytes": 153,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_8.png",
+      "kind": "icon",
+      "bytes": 162,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_knight_9.png",
+      "kind": "icon",
+      "bytes": 166,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_0.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_1.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_10.png",
+      "kind": "icon",
+      "bytes": 160,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_2.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_3.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_4.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_5.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_6.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_7.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_8.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_armor_mage_9.png",
+      "kind": "icon",
+      "bytes": 160,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_0.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_1.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_10.png",
+      "kind": "icon",
+      "bytes": 160,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_2.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_3.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_4.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_5.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_6.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_7.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_8.png",
+      "kind": "icon",
+      "bytes": 160,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_archer_9.png",
+      "kind": "icon",
+      "bytes": 160,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_0.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_1.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_10.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_2.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_3.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_4.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_5.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_6.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_7.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_8.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_knight_9.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_0.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_1.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_10.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_2.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_3.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_4.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_5.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_6.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_7.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_8.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_boots_mage_9.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_0.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_1.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_10.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_2.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_3.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_4.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_5.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_6.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_7.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_8.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_archer_9.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_0.png",
+      "kind": "icon",
+      "bytes": 128,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_1.png",
+      "kind": "icon",
+      "bytes": 125,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_10.png",
+      "kind": "icon",
+      "bytes": 155,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_2.png",
+      "kind": "icon",
+      "bytes": 128,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_3.png",
+      "kind": "icon",
+      "bytes": 128,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_4.png",
+      "kind": "icon",
+      "bytes": 146,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_5.png",
+      "kind": "icon",
+      "bytes": 146,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_6.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_7.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_8.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_knight_9.png",
+      "kind": "icon",
+      "bytes": 157,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_0.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_1.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_10.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_2.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_3.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_4.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_5.png",
+      "kind": "icon",
+      "bytes": 158,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_6.png",
+      "kind": "icon",
+      "bytes": 158,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_7.png",
+      "kind": "icon",
+      "bytes": 158,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_8.png",
+      "kind": "icon",
+      "bytes": 158,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_helmet_mage_9.png",
+      "kind": "icon",
+      "bytes": 155,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_0.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_1.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_10.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_2.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_3.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_4.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_5.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_6.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_7.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_8.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_archer_9.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_0.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_1.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_10.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_2.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_3.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_4.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_5.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_6.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_7.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_8.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_knight_9.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_0.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_1.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_10.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_2.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_3.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_4.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_5.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_6.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_7.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_8.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_legs_mage_9.png",
+      "kind": "icon",
+      "bytes": 151,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_0.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_1.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_10.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_2.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_3.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_4.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_5.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_6.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_7.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_8.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_ring_any_9.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_0.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_1.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_10.png",
+      "kind": "icon",
+      "bytes": 155,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_2.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_3.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_4.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_5.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_6.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_7.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_8.png",
+      "kind": "icon",
+      "bytes": 155,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_archer_9.png",
+      "kind": "icon",
+      "bytes": 155,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_0.png",
+      "kind": "icon",
+      "bytes": 129,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_1.png",
+      "kind": "icon",
+      "bytes": 126,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_10.png",
+      "kind": "icon",
+      "bytes": 153,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_2.png",
+      "kind": "icon",
+      "bytes": 129,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_3.png",
+      "kind": "icon",
+      "bytes": 129,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_4.png",
+      "kind": "icon",
+      "bytes": 125,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_5.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_6.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_7.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_8.png",
+      "kind": "icon",
+      "bytes": 144,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_knight_9.png",
+      "kind": "icon",
+      "bytes": 157,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_0.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_1.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_10.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_2.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_3.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_4.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_5.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_6.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_7.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_8.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_shield_mage_9.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_0.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_1.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_10.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_2.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_3.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_4.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_5.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_6.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_7.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_8.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_archer_9.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_0.png",
+      "kind": "icon",
+      "bytes": 131,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_1.png",
+      "kind": "icon",
+      "bytes": 145,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_10.png",
+      "kind": "icon",
+      "bytes": 155,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_2.png",
+      "kind": "icon",
+      "bytes": 131,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_3.png",
+      "kind": "icon",
+      "bytes": 148,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_4.png",
+      "kind": "icon",
+      "bytes": 139,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_5.png",
+      "kind": "icon",
+      "bytes": 141,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_6.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_7.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_8.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_knight_9.png",
+      "kind": "icon",
+      "bytes": 157,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_0.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_1.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_10.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_2.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_3.png",
+      "kind": "icon",
+      "bytes": 132,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_4.png",
+      "kind": "icon",
+      "bytes": 138,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_5.png",
+      "kind": "icon",
+      "bytes": 138,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_6.png",
+      "kind": "icon",
+      "bytes": 138,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_7.png",
+      "kind": "icon",
+      "bytes": 138,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_8.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/gear_weapon_mage_9.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item___generic.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_ancient_heartwood.png",
+      "kind": "icon",
+      "bytes": 130,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_bandit_pouch.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_bat_wing.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_boar_tusk.png",
+      "kind": "icon",
+      "bytes": 124,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_bone_crown.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_bone.png",
+      "kind": "icon",
+      "bytes": 143,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_captain_hat.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_crab_claw.png",
+      "kind": "icon",
+      "bytes": 149,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_demon_horn.png",
+      "kind": "icon",
+      "bytes": 127,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_dragon_heart.png",
+      "kind": "icon",
+      "bytes": 122,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_dragon_scale.png",
+      "kind": "icon",
+      "bytes": 150,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_ember_core.png",
+      "kind": "icon",
+      "bytes": 163,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_fairy_dust.png",
+      "kind": "icon",
+      "bytes": 146,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_fire_essence.png",
+      "kind": "icon",
+      "bytes": 163,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_flame_crown.png",
+      "kind": "icon",
+      "bytes": 173,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_frost_crystal.png",
+      "kind": "icon",
+      "bytes": 171,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_frost_pelt.png",
+      "kind": "icon",
+      "bytes": 176,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_ghost_essence.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_goblin_ear.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_gold.png",
+      "kind": "icon",
+      "bytes": 141,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_greater_potion.png",
+      "kind": "icon",
+      "bytes": 156,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_health_potion.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_hell_fang.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_honey.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_ice_core.png",
+      "kind": "icon",
+      "bytes": 154,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_iron_scrap.png",
+      "kind": "icon",
+      "bytes": 146,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_jackal_fang.png",
+      "kind": "icon",
+      "bytes": 116,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_magma_core.png",
+      "kind": "icon",
+      "bytes": 153,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_mummy_wrap.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_mushroom_spore.png",
+      "kind": "icon",
+      "bytes": 159,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_octopus_tentacle.png",
+      "kind": "icon",
+      "bytes": 140,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_old_skull.png",
+      "kind": "icon",
+      "bytes": 173,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_orc_tusk.png",
+      "kind": "icon",
+      "bytes": 133,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_pharaoh_mask.png",
+      "kind": "icon",
+      "bytes": 135,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_pirate_medal.png",
+      "kind": "icon",
+      "bytes": 147,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_return_scroll.png",
+      "kind": "icon",
+      "bytes": 123,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_rotten_flesh.png",
+      "kind": "icon",
+      "bytes": 134,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_salamander_scale.png",
+      "kind": "icon",
+      "bytes": 126,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_scorpion_stinger.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_slime_gel.png",
+      "kind": "icon",
+      "bytes": 139,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_spider_silk.png",
+      "kind": "icon",
+      "bytes": 156,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_treant_bark.png",
+      "kind": "icon",
+      "bytes": 127,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_venom_gland.png",
+      "kind": "icon",
+      "bytes": 169,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_vulture_feather.png",
+      "kind": "icon",
+      "bytes": 120,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_wolf_fang.png",
+      "kind": "icon",
+      "bytes": 139,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_wolf_pelt.png",
+      "kind": "icon",
+      "bytes": 170,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/item_yeti_fur.png",
+      "kind": "icon",
+      "bytes": 152,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_defense.png",
+      "kind": "icon",
+      "bytes": 129,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_distance.png",
+      "kind": "icon",
+      "bytes": 142,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_fire.png",
+      "kind": "icon",
+      "bytes": 138,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_focus.png",
+      "kind": "icon",
+      "bytes": 156,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_heal.png",
+      "kind": "icon",
+      "bytes": 124,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_magic.png",
+      "kind": "icon",
+      "bytes": 128,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/icons/skill_melee.png",
+      "kind": "icon",
+      "bytes": 137,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/ancient_treant.png",
+      "kind": "sprite",
+      "bytes": 430,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/archer.png",
+      "kind": "sprite",
+      "bytes": 1002,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/bandit.png",
+      "kind": "sprite",
+      "bytes": 340,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/bat.png",
+      "kind": "sprite",
+      "bytes": 305,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/bee.png",
+      "kind": "sprite",
+      "bytes": 299,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/boar.png",
+      "kind": "sprite",
+      "bytes": 312,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/captain.png",
+      "kind": "sprite",
+      "bytes": 405,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/crab.png",
+      "kind": "sprite",
+      "bytes": 306,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/demon.png",
+      "kind": "sprite",
+      "bytes": 412,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/dragon.png",
+      "kind": "sprite",
+      "bytes": 394,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/drop_coin.png",
+      "kind": "sprite",
+      "bytes": 193,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/drop_loot.png",
+      "kind": "sprite",
+      "bytes": 170,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/drop_potion.png",
+      "kind": "sprite",
+      "bytes": 183,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/dummy_guard.png",
+      "kind": "sprite",
+      "bytes": 392,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/dummy.png",
+      "kind": "sprite",
+      "bytes": 335,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/fairy.png",
+      "kind": "sprite",
+      "bytes": 357,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/fire_elemental.png",
+      "kind": "sprite",
+      "bytes": 355,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/flame_lord.png",
+      "kind": "sprite",
+      "bytes": 434,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/frost_queen.png",
+      "kind": "sprite",
+      "bytes": 363,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/ghost.png",
+      "kind": "sprite",
+      "bytes": 286,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/goblin.png",
+      "kind": "sprite",
+      "bytes": 336,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/healer.png",
+      "kind": "sprite",
+      "bytes": 362,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/hellhound.png",
+      "kind": "sprite",
+      "bytes": 374,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/icegolem.png",
+      "kind": "sprite",
+      "bytes": 321,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/icewolf.png",
+      "kind": "sprite",
+      "bytes": 336,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/jackal.png",
+      "kind": "sprite",
+      "bytes": 335,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/knight.png",
+      "kind": "sprite",
+      "bytes": 978,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/mage.png",
+      "kind": "sprite",
+      "bytes": 959,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/magma_golem.png",
+      "kind": "sprite",
+      "bytes": 340,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/merchant.png",
+      "kind": "sprite",
+      "bytes": 368,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/mummy.png",
+      "kind": "sprite",
+      "bytes": 293,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/mushroom.png",
+      "kind": "sprite",
+      "bytes": 305,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/octopus.png",
+      "kind": "sprite",
+      "bytes": 292,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/orc.png",
+      "kind": "sprite",
+      "bytes": 394,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/pharaoh.png",
+      "kind": "sprite",
+      "bytes": 362,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/pirate_captain.png",
+      "kind": "sprite",
+      "bytes": 392,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/pirate.png",
+      "kind": "sprite",
+      "bytes": 362,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/proj_arrow.png",
+      "kind": "sprite",
+      "bytes": 163,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/proj_bolt.png",
+      "kind": "sprite",
+      "bytes": 116,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/proj_fire.png",
+      "kind": "sprite",
+      "bytes": 125,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/salamander.png",
+      "kind": "sprite",
+      "bytes": 352,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/scorpion.png",
+      "kind": "sprite",
+      "bytes": 331,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/skeleton_king.png",
+      "kind": "sprite",
+      "bytes": 394,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/skeleton.png",
+      "kind": "sprite",
+      "bytes": 348,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/slime.png",
+      "kind": "sprite",
+      "bytes": 284,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/snake.png",
+      "kind": "sprite",
+      "bytes": 297,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/spider.png",
+      "kind": "sprite",
+      "bytes": 328,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/trainer.png",
+      "kind": "sprite",
+      "bytes": 346,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/treant.png",
+      "kind": "sprite",
+      "bytes": 383,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/vulture.png",
+      "kind": "sprite",
+      "bytes": 340,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/wizard.png",
+      "kind": "sprite",
+      "bytes": 379,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/wolf.png",
+      "kind": "sprite",
+      "bytes": 334,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/yeti.png",
+      "kind": "sprite",
+      "bytes": 300,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/sprites/zombie.png",
+      "kind": "sprite",
+      "bytes": 330,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    },
+    {
+      "file": "assets/tiles.png",
+      "kind": "tileset",
+      "bytes": 4192,
+      "source": {
+        "kind": "procedural-code",
+        "tool": "client/src/gfx",
+        "license": "project-original"
+      },
+      "technical_checks_passed": true
+    }
+  ]
+}
